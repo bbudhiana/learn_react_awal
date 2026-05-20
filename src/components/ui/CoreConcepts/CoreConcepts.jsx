@@ -31,9 +31,9 @@ export default function CoreConcepts() {
 
             {/* using destructuring */}
             {/* key ditambahkan untuk memastikan setiap elemen memiliki ID unik dan tidak ada error */}
-            {CORE_CONCEPTS.map((concept) => (
+            {/* {CORE_CONCEPTS.map((concept) => (
               <CoreConceptAlternative key={concept.title} {...concept} />
-            ))}
+            ))} */}
 
             {/* <CoreConceptAlternative {...CORE_CONCEPTS[0]} />
             <CoreConceptAlternative {...CORE_CONCEPTS[1]} />
